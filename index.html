@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e8">
+  <title>Para a Clara ❤️</title>
+  <meta name="description" content="Uma mensagem especial para a Clara.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; --paper:#f6f1e8; --ink:#403b35; --muted:#82796e; --accent:#9a6d61; }
+    * { box-sizing: border-box; }
+    html, body { min-height:100%; margin:0; }
+    body {
+      background: var(--paper); color:var(--ink);
+      font-family:"DM Sans", sans-serif;
+      display:flex; align-items:center; justify-content:center;
+      padding:28px 20px;
+    }
+    main {
+      width:min(100%, 520px); text-align:center;
+      padding:clamp(28px, 7vw, 52px) clamp(22px, 6vw, 44px);
+      border:1px solid rgba(154,109,97,.25);
+      background:rgba(255,255,255,.28);
+      box-shadow:0 18px 60px rgba(75,58,43,.06);
+      position:relative;
+      animation: arrive 1s ease both;
+    }
+    main:before, main:after {
+      content:""; position:absolute; width:34px; height:34px;
+      border-color:rgba(154,109,97,.55); border-style:solid;
+    }
+    main:before { top:12px; left:12px; border-width:1px 0 0 1px; }
+    main:after { bottom:12px; right:12px; border-width:0 1px 1px 0; }
+    .eyebrow {
+      text-transform:uppercase; letter-spacing:.24em; font-size:10px;
+      color:var(--muted); margin:0 0 18px;
+    }
+    h1 {
+      font-family:"Playfair Display", Georgia, serif; font-weight:500;
+      font-size:clamp(38px, 10vw, 52px); line-height:1.08;
+      margin:0; color:#51443d;
+    }
+    .rule { width:42px; height:1px; background:var(--accent); margin:24px auto 26px; opacity:.7; }
+    .message { font-size:clamp(14px, 3.8vw, 16px); line-height:1.78; font-weight:400; }
+    .message p { margin:0 0 17px; }
+    .closing {
+      font-family:"Playfair Display", Georgia, serif; font-size:clamp(19px, 5vw, 23px);
+      line-height:1.55; color:#80594f; margin:25px 0 22px !important;
+    }
+    .signoff { color:var(--muted); font-size:13px; letter-spacing:.03em; margin-top:22px !important; }
+    .heart { color:var(--accent); font-size:18px; display:inline-block; animation:pulse 2.4s ease-in-out infinite; }
+    .signature-wrap {
+      width:min(250px, 78%);
+      height:76px;
+      margin:8px auto 0;
+      position:relative;
+      color:#80594f;
+    }
+    .signature {
+      position:absolute;
+      z-index:1;
+      left:50%;
+      top:19px;
+      transform:translateX(-50%) rotate(-7deg);
+      white-space:nowrap;
+      font-family:"Dancing Script", cursive;
+      font-size:clamp(39px, 10vw, 47px);
+      font-weight:600;
+      line-height:1;
+      letter-spacing:-.045em;
+      color:#80594f;
+    }
+    .signature-wrap svg {
+      position:absolute;
+      inset:0;
+      width:100%;
+      height:100%;
+      overflow:visible;
+    }
+    .signature-wrap path {
+      fill:none;
+      stroke:#80594f;
+      stroke-width:1.35;
+      stroke-linecap:round;
+      stroke-linejoin:round;
+    }
+    @keyframes arrive { from {opacity:0; transform:translateY(12px)} to {opacity:1; transform:translateY(0)} }
+    @keyframes pulse { 0%,100% {transform:scale(1)} 50% {transform:scale(1.13)} }
+    @media (max-height:700px) {
+      body { padding:12px; }
+      main { padding:22px 22px; }
+      .rule { margin:15px auto 17px; }
+      .message { line-height:1.55; font-size:14px; }
+      .message p { margin-bottom:11px; }
+      .closing { margin:16px 0 12px !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *:before, *:after {animation:none !important; transition:none !important;} }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Uma mensagem especial</p>
+    <h1>Para a Clara</h1>
+    <div class="rule"></div>
+    <section class="message">
+      <p>Há uma coisa que gostava que levasses contigo, não só neste Natal, mas em todos os dias que ainda tens pela frente.</p>
+      <p>Nem tudo precisa de ser pensado, previsto ou controlado. Nem todos os caminhos precisam de um destino definido. Às vezes, as melhores coisas acontecem precisamente quando deixamos de tentar perceber tudo e simplesmente nos permitimos viver.</p>
+      <p>Não deixes que o medo daquilo que pode acontecer te roube a felicidade daquilo que está a acontecer.</p>
+      <p>Dá-te permissão para respirar, para falhar, para mudar de planos, para te surpreenderes e, acima de tudo, para seres feliz.</p>
+      <p>Tens tantos lugares para conhecer, tantas histórias para viver, tantas gargalhadas para dar e tantas coisas bonitas à tua espera.</p>
+      <p>Não te esqueças de aproveitar a viagem. ❤️</p>
+      <p class="closing">Que nunca te faltem motivos para sorrir, coragem para partir, liberdade para mudar de planos e vontade de viver tudo aquilo que ainda nem imaginas. <span class="heart">♥</span></p>
+      <p class="signoff"><strong>You’re Gonna Go Far</strong></p>
+      <p class="signoff">Feliz Natal, do teu primo preferido :)</p>
+      <div class="signature-wrap" role="img" aria-label="Assinatura estilizada de Ricardo">
+        <svg viewBox="0 0 250 76" aria-hidden="true">
+          <path d="M22 48 C4 40, 20 13, 69 7 C106 2, 119 12, 91 31 C76 42, 59 51, 45 63" />
+          <path d="M51 56 C91 68, 148 61, 225 48 C205 60, 170 68, 126 73" />
+        </svg>
+        <span class="signature">Ricardo</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
